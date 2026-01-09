@@ -8,7 +8,8 @@ export default function About() {
 
             <div className="prose dark:prose-invert max-w-none" style={{ color: 'var(--text)' }}>
                 <p className="mb-4">
-                    uGames, dijital oyun dünyasında güvenilir ve hızlı alışverişin adresi olarak yola çıkmıştır.
+                    <strong>Unifor Yazılım ve Teknoloji</strong> bünyesinde hizmet veren <strong>uGames</strong>,
+                    dijital oyun dünyasında güvenilir ve hızlı alışverişin adresi olarak yola çıkmıştır.
                     Oyuncuların ihtiyaç duyduğu oyun hesapları, epin kodları, oyun paraları ve diğer dijital ürünleri
                     en uygun fiyatlarla ve güvenli ödeme altyapısıyla sunmayı hedefliyoruz.
                 </p>
@@ -33,6 +34,16 @@ export default function About() {
                     <li><strong>7/24 Destek:</strong> Her türlü soru ve sorununuz için uzman destek ekibimiz yanınızda.</li>
                     <li><strong>Uygun Fiyatlar:</strong> Piyasadaki en rekabetçi fiyatlarla bütçe dostu alışveriş.</li>
                 </ul>
+
+                <h2 className="text-xl font-bold mt-8 mb-4">İletişim Bilgileri</h2>
+                <p className="mb-4">
+                    <strong>Şirket Ünvanı:</strong> Unifor Yazılım ve Teknoloji<br />
+                    <strong>Marka:</strong> uGames<br />
+                    <strong>Adres:</strong> Pınarbaşı Mah. Pınarbaşı Cd. No:46, Konyaaltı/Antalya<br />
+                    <strong>E-posta:</strong> support@unifor.info<br />
+                    <strong>Telefon:</strong> +90 530 909 62 18<br />
+                    <strong>Vergi No:</strong> 4140662799
+                </p>
             </div>
         </div>
     )
